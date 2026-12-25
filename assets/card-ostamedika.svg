@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <clipPath id="frame"><rect width="1200" height="230" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="230" fill="#13120f"/>
+  <circle cx="60" cy="60" r="32" fill="none" stroke="#e3b341" stroke-opacity=".35"/>
+  <svg x="32" y="32" width="56" height="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><defs><linearGradient id="ostamedika-g" x1="37.5" y1="37.5" x2="218.5" y2="218.5" gradientUnits="userSpaceOnUse"><stop stop-color="#3466d1"/><stop offset="1" stop-color="#183687"/></linearGradient></defs><circle cx="128" cy="128" r="128" fill="url(#ostamedika-g)"/><path fill="#f2d594" fill-rule="evenodd" d="M128 38A44.5 44.5 0 0 1 128 118A44.5 44.5 0 0 1 128 38Z"/><path fill="#ffffff" fill-rule="evenodd" d="M218 128A44.5 44.5 0 0 1 138 128A44.5 44.5 0 0 1 218 128ZM128 218A44.5 44.5 0 0 1 128 138A44.5 44.5 0 0 1 128 218ZM38 128A44.5 44.5 0 0 1 118 128A44.5 44.5 0 0 1 38 128Z"/></svg>
+  <text x="104" y="56" font-size="24" font-weight="800" fill="#f0ece2">Ostamedika</text>
+  <text x="104" y="78" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#a39c8a">↗ harris-simrs.vercel.app</text>
+  <g transform="translate(1126,50)">
+  <circle r="4" fill="#e3b341"><animate attributeName="opacity" values="1;.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
+  <circle r="4" fill="none" stroke="#e3b341"><animate attributeName="r" values="4;11" dur="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.4s" repeatCount="indefinite"/></circle>
+  <text x="12" y="4" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#e3b341">LIVE</text></g>
+  <text x="32" y="128" font-size="14.5" fill="#f0ece2" fill-opacity=".85">Hospital system: registration, medical records,</text>
+  <text x="32" y="150" font-size="14.5" fill="#f0ece2" fill-opacity=".85">pharmacy, wards &amp; billing, plus a patient app.</text>
+  <g transform="translate(32,178)"><rect width="73.80000000000001" height="24" rx="6" fill="#3b2f14" fill-opacity=".6" stroke="#e3b341" stroke-opacity=".3"/><text x="36.900000000000006" y="16.5" text-anchor="middle" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="11.5" fill="#f2cc60">Next.js</text></g><g transform="translate(113.80000000000001,178)"><rect width="96" height="24" rx="6" fill="#3b2f14" fill-opacity=".6" stroke="#e3b341" stroke-opacity=".3"/><text x="48" y="16.5" text-anchor="middle" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="11.5" fill="#f2cc60">PostgreSQL</text></g><g transform="translate(217.8,178)"><rect width="73.80000000000001" height="24" rx="6" fill="#3b2f14" fill-opacity=".6" stroke="#e3b341" stroke-opacity=".3"/><text x="36.900000000000006" y="16.5" text-anchor="middle" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="11.5" fill="#f2cc60">Flutter</text></g>
+  <g transform="translate(1144,178) scale(1)" fill="none" stroke="#e3b341" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g>
+  <path d="M712 106H753l5 -5 6 22 9 -40 8 32 5 -9H826H867l5 -5 6 22 9 -40 8 32 5 -9H940H981l5 -5 6 22 9 -40 8 32 5 -9H1054" fill="none" stroke="#e3b341" stroke-opacity=".4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle r="5" fill="#f2cc60"><animateMotion path="M712 106H753l5 -5 6 22 9 -40 8 32 5 -9H826H867l5 -5 6 22 9 -40 8 32 5 -9H940H981l5 -5 6 22 9 -40 8 32 5 -9H1054" dur="9s" keyPoints="0;0;1;1" keyTimes="0;.02;.86;1" calcMode="linear" repeatCount="indefinite"/></circle>
+    <g transform="translate(712,106)">
+      <circle r="25" fill="#0d1117" stroke="#e3b341" stroke-opacity=".45" stroke-width="1.5"/>
+      <circle r="25" fill="#e3b341" opacity="0"><animate attributeName="opacity" values="0;0;.26;.26;0" keyTimes="0;0.001;0.03;.96;1" dur="9s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-13,-13) scale(1.0833333333333333)" fill="none" stroke="#f2cc60" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V2.8h6V4M9 10.5h6M9 15h4"/></g>
+      <text y="52" text-anchor="middle" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#a39c8a">register</text></g>
+<g transform="translate(826,106)">
+      <circle r="25" fill="#0d1117" stroke="#e3b341" stroke-opacity=".45" stroke-width="1.5"/>
+      <circle r="25" fill="#e3b341" opacity="0"><animate attributeName="opacity" values="0;0;.26;.26;0" keyTimes="0;0.28;0.31;.96;1" dur="9s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-13,-13) scale(1.0833333333333333)" fill="none" stroke="#f2cc60" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C6 16.4 3 13 3 9.2A4.7 4.7 0 0 1 12 7a4.7 4.7 0 0 1 9 2.2c0 3.8-3 7.2-9 11.3Z"/><path d="M12 10v5M9.5 12.5h5"/></g>
+      <text y="52" text-anchor="middle" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#a39c8a">clinic</text></g>
+<g transform="translate(940,106)">
+      <circle r="25" fill="#0d1117" stroke="#e3b341" stroke-opacity=".45" stroke-width="1.5"/>
+      <circle r="25" fill="#e3b341" opacity="0"><animate attributeName="opacity" values="0;0;.26;.26;0" keyTimes="0;0.56;0.59;.96;1" dur="9s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-13,-13) scale(1.0833333333333333)" fill="none" stroke="#f2cc60" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.6" y="8" width="18.8" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="m9.2 9.2 5.6 5.6"/></g>
+      <text y="52" text-anchor="middle" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#a39c8a">pharmacy</text></g>
+<g transform="translate(1054,106)">
+      <circle r="25" fill="#0d1117" stroke="#e3b341" stroke-opacity=".45" stroke-width="1.5"/>
+      <circle r="25" fill="#e3b341" opacity="0"><animate attributeName="opacity" values="0;0;.26;.26;0" keyTimes="0;0.84;0.87;.96;1" dur="9s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-13,-13) scale(1.0833333333333333)" fill="none" stroke="#f2cc60" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.8v18.4l2.4-1.7 2.3 1.7 2.3-1.7 2.3 1.7 2.3-1.7 2.4 1.7V2.8l-2.4 1.7-2.3-1.7L12 4.5 9.7 2.8 7.4 4.5Z"/><path d="M9 9.5h6M9 13.5h4"/></g>
+      <text y="52" text-anchor="middle" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#a39c8a">billing</text></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="229" rx="20" fill="none" stroke="#e3b341" stroke-opacity=".28"/>
+</svg>

@@ -4,9 +4,9 @@
 </defs>
 <g clip-path="url(#frame)">
   <rect width="590" height="230" fill="#13120f"/>
-  <rect x="28" y="28" width="64" height="64" rx="18" fill="none" stroke="#e3b341" stroke-opacity=".35"/>
-  <svg x="32" y="32" width="56" height="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="4" y="4" width="92" height="92" rx="22" fill="#fff"/><svg x="10" y="10" width="80" height="80" viewBox="-209 0 1200 1200"><rect x="-168" y="100" width="212" height="1000" fill="#42C4FB"/><polygon fill="#42C4FB" points="150,600 650,100 950,100 300,750"/><polygon fill="#42C4FB" points="525,675 650,550 950,550 675,825"/><polygon fill="#05A9F4" points="375,825 525,675 675,825 525,975"/><polygon fill="#01579B" points="525,975 750,900 950,1100 650,1100"/><polygon fill="#074A93" points="525,975 675,825 750,900"/></svg></svg>
-  <text x="104" y="56" font-size="24" font-weight="800" fill="#f0ece2">Kasir Central</text>
+  <circle cx="60" cy="60" r="32" fill="none" stroke="#e3b341" stroke-opacity=".35"/>
+  <svg x="32" y="32" width="56" height="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><defs><linearGradient id="ostaniaga-g" x1="37.5" y1="37.5" x2="218.5" y2="218.5" gradientUnits="userSpaceOnUse"><stop stop-color="#3eb0e8"/><stop offset="1" stop-color="#1371a9"/></linearGradient></defs><circle cx="128" cy="128" r="128" fill="url(#ostaniaga-g)"/><path fill="#ffffff" fill-rule="evenodd" d="M66.6 156.3V137.9A30.8 30.8 0 0 1 97.4 107.1H182.4A7.2 7.2 0 0 1 189.6 114.3V156.3ZM110.2 124.4A7.4 7.4 0 1 0 110.2 139.2A7.4 7.4 0 1 0 110.2 124.4ZM135.8 124.4A7.4 7.4 0 1 0 135.8 139.2A7.4 7.4 0 1 0 135.8 124.4ZM161.3 124.4A7.4 7.4 0 1 0 161.3 139.2A7.4 7.4 0 1 0 161.3 124.4ZM66.6 168.8H189.6A28.4 28.4 0 0 1 161.2 197.2H73.8A7.2 7.2 0 0 1 66.6 190Z"/><path fill="#f2d594" fill-rule="evenodd" d="M115.4 94.8V82.5A21 21 0 0 1 136.4 61.5H177.4A7.2 7.2 0 0 1 184.6 68.7V94.8Z"/></svg>
+  <text x="104" y="56" font-size="24" font-weight="800" fill="#f0ece2">Ostaniaga</text>
   <text x="104" y="78" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#a39c8a">↗ harris-pos.vercel.app</text>
   <g transform="translate(516,50)">
   <circle r="4" fill="#e3b341"><animate attributeName="opacity" values="1;.3;1" dur="1.4s" repeatCount="indefinite"/></circle>

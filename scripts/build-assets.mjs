@@ -170,10 +170,13 @@ const live = (x, y) => `<g transform="translate(${x},${y})">
   <text x="12" y="4" font-family="${MONO}" font-size="11" font-weight="700" letter-spacing="1.5" fill="${T.accent}">LIVE</text></g>`;
 
 // The project's real site logo (scripts/icons/projects), nested as its own <svg>.
+// Gradient ids get the file name as a prefix so several logos can share one card.
 const logo = (n, x, y, size) => fs.readFileSync(path.join(here, 'icons/projects', n + '.svg'), 'utf8')
-  .trim().replace(/<svg\b/, `<svg x="${x}" y="${y}" width="${size}" height="${size}"`).replace(/\s(width|height)="32"(?=[^<]*viewBox|\s*>)/g, '');
+  .trim().replace(/<svg\b/, `<svg x="${x}" y="${y}" width="${size}" height="${size}"`).replace(/\s(width|height)="32"(?=[^<]*viewBox|\s*>)/g, '')
+  .replace(/\bid="/g, `id="${n}-`).replace(/url\(#/g, `url(#${n}-`);
 
-function card({ file, title, host, desc, tags, W = 590, extra = '' }) {
+// OSTAVU logos are round, so their hairline ring is too. `square` keeps the rounded box.
+function card({ file, title, host, desc, tags, W = 590, extra = '', square = false }) {
   const H = 230;
   write(`card-${file}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${FONT}">
 <defs>
@@ -181,7 +184,7 @@ function card({ file, title, host, desc, tags, W = 590, extra = '' }) {
 </defs>
 <g clip-path="url(#frame)">
   <rect width="${W}" height="${H}" fill="${T.panel}"/>
-  <rect x="28" y="28" width="64" height="64" rx="18" fill="none" stroke="${T.accent}" stroke-opacity=".35"/>
+  ${square ? `<rect x="28" y="28" width="64" height="64" rx="18" fill="none" stroke="${T.accent}" stroke-opacity=".35"/>` : `<circle cx="60" cy="60" r="32" fill="none" stroke="${T.accent}" stroke-opacity=".35"/>`}
   ${logo(file, 32, 32, 56)}
   <text x="104" y="56" font-size="24" font-weight="800" fill="${T.text}">${esc(title)}</text>
   <text x="104" y="78" font-family="${MONO}" font-size="12.5" fill="${T.muted}">${esc(host)}</text>
@@ -217,16 +220,65 @@ const browser = (() => {
   </g>`;
 })();
 
-card({ file: 'portfolio', title: 'harris.web.id', host: '↗ harris.web.id', W: 1200,
+// Wide OSTAVU card: the seven products around the parent mark, with one gold dot going round.
+const PRODUCTS = ['ostamedika', 'ostalab', 'ostakarya', 'ostaniaga', 'ostalaman', 'ostarestu', 'ostawidya'];
+const orbitPath = (cx, cy, rx, ry) => `M${cx} ${cy - ry}A${rx} ${ry} 0 0 1 ${cx} ${cy + ry}A${rx} ${ry} 0 0 1 ${cx} ${cy - ry}Z`;
+const orbitProducts = (() => {
+  const cx = 875, cy = 115, rx = 170, ry = 70, size = 44, dur = 21;
+  const items = PRODUCTS.map((n, i) => {
+    const a = (i / PRODUCTS.length) * Math.PI * 2 - Math.PI / 2;
+    const x = (cx + rx * Math.cos(a)).toFixed(1), y = (cy + ry * Math.sin(a)).toFixed(1);
+    // Each logo swells a little as the dot passes behind it.
+    return `<g transform="translate(${x},${y})"><g>
+      <animateTransform attributeName="transform" type="scale" values="1.12;1;1;1.12" keyTimes="0;.06;.94;1" dur="${dur}s" begin="${(i * dur / PRODUCTS.length - dur).toFixed(2)}s" repeatCount="indefinite"/>
+      <circle r="${size / 2 + 5}" fill="${T.panel}"/>${logo(n, -size / 2, -size / 2, size)}</g></g>`;
+  }).join('\n');
+  const ring = orbitPath(cx, cy, rx, ry);
+  return `<path d="${ring}" fill="none" stroke="${T.accent}" stroke-opacity=".3" stroke-dasharray="2 7"/>
+    <circle r="4.5" fill="${T.accentSoft}"><animateMotion path="${ring}" dur="${dur}s" repeatCount="indefinite" calcMode="linear"/></circle>
+    ${items}
+    ${logo('ostavu', cx - 30, cy - 30, 60)}`;
+})();
+
+// Wide Ostamedika card: one patient (the gold dot) going through the four desks on a heartbeat line.
+const GLYPH4 = {
+  register: '<rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V2.8h6V4M9 10.5h6M9 15h4"/>',
+  clinic: '<path d="M12 20.5C6 16.4 3 13 3 9.2A4.7 4.7 0 0 1 12 7a4.7 4.7 0 0 1 9 2.2c0 3.8-3 7.2-9 11.3Z"/><path d="M12 10v5M9.5 12.5h5"/>',
+  pharmacy: '<rect x="2.6" y="8" width="18.8" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="m9.2 9.2 5.6 5.6"/>',
+  billing: '<path d="M5 2.8v18.4l2.4-1.7 2.3 1.7 2.3-1.7 2.3 1.7 2.3-1.7 2.4 1.7V2.8l-2.4 1.7-2.3-1.7L12 4.5 9.7 2.8 7.4 4.5Z"/><path d="M9 9.5h6M9 13.5h4"/>',
+};
+const journey = (() => {
+  const y = 106, stops = [712, 826, 940, 1054], dur = 9;
+  const beat = x => `H${x + 41}l5 -5 6 22 9 -40 8 32 5 -9H${x + 114}`;
+  const line = `M${stops[0]} ${y}${stops.slice(0, 3).map(beat).join('')}`;
+  const reach = [0, .28, .56, .84];
+  return `<path d="${line}" fill="none" stroke="${T.accent}" stroke-opacity=".4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle r="5" fill="${T.accentSoft}"><animateMotion path="${line}" dur="${dur}s" keyPoints="0;0;1;1" keyTimes="0;.02;.86;1" calcMode="linear" repeatCount="indefinite"/></circle>
+    ${stops.map((x, i) => `<g transform="translate(${x},${y})">
+      <circle r="25" fill="${T.bg}" stroke="${T.accent}" stroke-opacity=".45" stroke-width="1.5"/>
+      <circle r="25" fill="${T.accent}" opacity="0"><animate attributeName="opacity" values="0;0;.26;.26;0" keyTimes="0;${Math.max(.001, reach[i])};${(reach[i] + .03).toFixed(2)};.96;1" dur="${dur}s" repeatCount="indefinite"/></circle>
+      <g transform="translate(-13,-13) scale(${26 / 24})" fill="none" stroke="${T.accentSoft}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${Object.values(GLYPH4)[i]}</g>
+      <text y="52" text-anchor="middle" font-family="${MONO}" font-size="12.5" fill="${T.muted}">${Object.keys(GLYPH4)[i]}</text></g>`).join('\n')}`;
+})();
+
+card({ file: 'portfolio', title: 'harris.web.id', host: '↗ harris.web.id', W: 1200, square: true,
   desc: ['Personal portfolio, blog, guestbook & mini-games —', 'with its own Harris AI chatbot.'], tags: ['Next.js', 'Prisma', 'PostgreSQL'], extra: browser });
-card({ file: 'wedding', title: 'WeddingOS', host: '↗ harris-wedding-os.vercel.app',
-  desc: ['Wedding planner: budget, guests, WhatsApp invites,', 'live RSVP, seating & QR check-in + AI assistant.'], tags: ['Next.js', 'Realtime', 'AI'] });
-card({ file: 'learnplay', title: 'LearnPlay', host: '↗ harris-learnplay.vercel.app',
-  desc: ['Gamified LMS: courses, XP & streaks, CBT / CPNS', 'tryouts, QR live quiz & verifiable certificates.'], tags: ['Next.js', 'Gamification', 'AI Tutor'] });
-card({ file: 'hris', title: 'HRIS', host: '↗ harris-hris.vercel.app',
-  desc: ['Face attendance with liveness & geofence, leave &', 'overtime approvals, payroll with BPJS / PPh 21.'], tags: ['Next.js', 'Supabase', 'RLS'] });
-card({ file: 'pos', title: 'Kasir Central', host: '↗ harris-pos.vercel.app',
+card({ file: 'ostavu', title: 'OSTAVU', host: '↗ ostavu.vercel.app', W: 1200,
+  desc: ['My startup: seven products for hospitals, labs, HR,', 'retail, websites, weddings & online classes.'], tags: ['Next.js', 'Flutter', 'PostgreSQL'], extra: orbitProducts });
+card({ file: 'ostamedika', title: 'Ostamedika', host: '↗ harris-simrs.vercel.app', W: 1200,
+  desc: ['Hospital system: registration, medical records,', 'pharmacy, wards & billing, plus a patient app.'], tags: ['Next.js', 'PostgreSQL', 'Flutter'], extra: journey });
+card({ file: 'ostalab', title: 'Ostalab', host: '↗ harris-simlab.vercel.app',
+  desc: ['Lab system: barcoded samples, critical-value alerts,', 'two-step validation, online results & queue display.'], tags: ['Next.js', 'PostgreSQL', 'Barcode'] });
+card({ file: 'ostakarya', title: 'Ostakarya', host: '↗ harris-hris.vercel.app',
+  desc: ['HRIS: face attendance with liveness & geofence,', 'leave & overtime approvals, BPJS / PPh 21 payroll.'], tags: ['Next.js', 'Supabase', 'RLS'] });
+card({ file: 'ostaniaga', title: 'Ostaniaga', host: '↗ harris-pos.vercel.app',
   desc: ['Online/offline POS & back office for multi-branch', 'stores: barcode, QRIS, Bluetooth printing.'], tags: ['Flutter', 'Next.js', 'QRIS'] });
+card({ file: 'ostalaman', title: 'Ostalaman', host: '↗ harris-cms.vercel.app',
+  desc: ['Company-website CMS: 24 section types, 8 business', 'templates, drag-and-drop menus & AI translation.'], tags: ['Next.js', 'Prisma', 'AI'] });
+card({ file: 'ostarestu', title: 'Ostarestu', host: '↗ harris-wedding-os.vercel.app',
+  desc: ['Wedding planner: budget, guests, WhatsApp invites,', 'live RSVP, seating & QR check-in + AI assistant.'], tags: ['Next.js', 'Realtime', 'AI'] });
+card({ file: 'ostawidya', title: 'Ostawidya', host: '↗ harris-learnplay.vercel.app',
+  desc: ['Gamified LMS: courses, XP & streaks, CBT / CPNS', 'tryouts, QR live quiz & verifiable certificates.'], tags: ['Next.js', 'Gamification', 'AI Tutor'] });
 
 // ───────────────────────── TECH STACK TILES ─────────────────────────
 // Logos keep their original brand colors (devicon, as on harris.web.id).
