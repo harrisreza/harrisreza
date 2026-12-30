@@ -56,14 +56,14 @@
 
 <p align="center">
   <a href="https://harris.web.id"><img src="./assets/card-portfolio.svg" width="100%" alt="harris.web.id"/></a>
-  <a href="https://ostavu.vercel.app"><img src="./assets/card-ostavu.svg" width="100%" alt="OSTAVU, my startup with seven products"/></a>
-  <a href="https://harris-simrs.vercel.app/login"><img src="./assets/card-ostamedika.svg" width="100%" alt="Ostamedika, hospital information system"/></a>
-  <a href="https://harris-simlab.vercel.app/login"><img src="./assets/card-ostalab.svg" width="49.3%" alt="Ostalab, laboratory information system"/></a>
-  <a href="https://harris-hris.vercel.app/login"><img src="./assets/card-ostakarya.svg" width="49.3%" alt="Ostakarya, HRIS and payroll"/></a>
-  <a href="https://harris-pos.vercel.app/"><img src="./assets/card-ostaniaga.svg" width="49.3%" alt="Ostaniaga, point of sale and back office"/></a>
-  <a href="https://harris-cms.vercel.app/"><img src="./assets/card-ostalaman.svg" width="49.3%" alt="Ostalaman, company website CMS"/></a>
-  <a href="https://harris-wedding-os.vercel.app/"><img src="./assets/card-ostarestu.svg" width="49.3%" alt="Ostarestu, wedding planner and digital invitations"/></a>
-  <a href="https://harris-learnplay.vercel.app/"><img src="./assets/card-ostawidya.svg" width="49.3%" alt="Ostawidya, gamified learning platform"/></a>
+  <a href="https://ostavu.web.id"><img src="./assets/card-ostavu.svg" width="100%" alt="OSTAVU, my startup with seven products"/></a>
+  <a href="https://ostamedika.ostavu.web.id/login"><img src="./assets/card-ostamedika.svg" width="100%" alt="Ostamedika, hospital information system"/></a>
+  <a href="https://ostalab.ostavu.web.id/login"><img src="./assets/card-ostalab.svg" width="49.3%" alt="Ostalab, laboratory information system"/></a>
+  <a href="https://ostakarya.ostavu.web.id/login"><img src="./assets/card-ostakarya.svg" width="49.3%" alt="Ostakarya, HRIS and payroll"/></a>
+  <a href="https://ostaniaga.ostavu.web.id/"><img src="./assets/card-ostaniaga.svg" width="49.3%" alt="Ostaniaga, point of sale and back office"/></a>
+  <a href="https://ostalaman.ostavu.web.id/"><img src="./assets/card-ostalaman.svg" width="49.3%" alt="Ostalaman, company website CMS"/></a>
+  <a href="https://ostarestu.ostavu.web.id/"><img src="./assets/card-ostarestu.svg" width="49.3%" alt="Ostarestu, wedding planner and digital invitations"/></a>
+  <a href="https://ostawidya.ostavu.web.id/"><img src="./assets/card-ostawidya.svg" width="49.3%" alt="Ostawidya, gamified learning platform"/></a>
 </p>
 
 <br/>

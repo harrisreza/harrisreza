@@ -7,7 +7,7 @@
   <circle cx="60" cy="60" r="32" fill="none" stroke="#e3b341" stroke-opacity=".35"/>
   <svg x="32" y="32" width="56" height="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><defs><linearGradient id="ostakarya-g" x1="37.5" y1="37.5" x2="218.5" y2="218.5" gradientUnits="userSpaceOnUse"><stop stop-color="#1b975f"/><stop offset="1" stop-color="#0a5635"/></linearGradient></defs><circle cx="128" cy="128" r="128" fill="url(#ostakarya-g)"/><path fill="#f2d594" fill-rule="evenodd" d="M103 75.3A25 25 0 1 1 153 75.3A25 25 0 1 1 103 75.3Z"/><path fill="#ffffff" fill-rule="evenodd" d="M52.8 99.8C96.9 118.1 122 150 123.4 210C78.7 200.2 50.9 158.1 52.8 99.8ZM203.2 99.8C159.1 118.1 134 150 132.6 210C177.3 200.2 205.1 158.1 203.2 99.8Z"/></svg>
   <text x="104" y="56" font-size="24" font-weight="800" fill="#f0ece2">Ostakarya</text>
-  <text x="104" y="78" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#a39c8a">↗ harris-hris.vercel.app</text>
+  <text x="104" y="78" font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#a39c8a">↗ ostakarya.ostavu.web.id</text>
   <g transform="translate(516,50)">
   <circle r="4" fill="#e3b341"><animate attributeName="opacity" values="1;.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
   <circle r="4" fill="none" stroke="#e3b341"><animate attributeName="r" values="4;11" dur="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.4s" repeatCount="indefinite"/></circle>

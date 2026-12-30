@@ -263,21 +263,21 @@ const journey = (() => {
 
 card({ file: 'portfolio', title: 'harris.web.id', host: '↗ harris.web.id', W: 1200, square: true,
   desc: ['Personal portfolio, blog, guestbook & mini-games —', 'with its own Harris AI chatbot.'], tags: ['Next.js', 'Prisma', 'PostgreSQL'], extra: browser });
-card({ file: 'ostavu', title: 'OSTAVU', host: '↗ ostavu.vercel.app', W: 1200,
+card({ file: 'ostavu', title: 'OSTAVU', host: '↗ ostavu.web.id', W: 1200,
   desc: ['My startup: seven products for hospitals, labs, HR,', 'retail, websites, weddings & online classes.'], tags: ['Next.js', 'Flutter', 'PostgreSQL'], extra: orbitProducts });
-card({ file: 'ostamedika', title: 'Ostamedika', host: '↗ harris-simrs.vercel.app', W: 1200,
+card({ file: 'ostamedika', title: 'Ostamedika', host: '↗ ostamedika.ostavu.web.id', W: 1200,
   desc: ['Hospital system: registration, medical records,', 'pharmacy, wards & billing, plus a patient app.'], tags: ['Next.js', 'PostgreSQL', 'Flutter'], extra: journey });
-card({ file: 'ostalab', title: 'Ostalab', host: '↗ harris-simlab.vercel.app',
+card({ file: 'ostalab', title: 'Ostalab', host: '↗ ostalab.ostavu.web.id',
   desc: ['Lab system: barcoded samples, critical-value alerts,', 'two-step validation, online results & queue display.'], tags: ['Next.js', 'PostgreSQL', 'Barcode'] });
-card({ file: 'ostakarya', title: 'Ostakarya', host: '↗ harris-hris.vercel.app',
+card({ file: 'ostakarya', title: 'Ostakarya', host: '↗ ostakarya.ostavu.web.id',
   desc: ['HRIS: face attendance with liveness & geofence,', 'leave & overtime approvals, BPJS / PPh 21 payroll.'], tags: ['Next.js', 'Supabase', 'RLS'] });
-card({ file: 'ostaniaga', title: 'Ostaniaga', host: '↗ harris-pos.vercel.app',
+card({ file: 'ostaniaga', title: 'Ostaniaga', host: '↗ ostaniaga.ostavu.web.id',
   desc: ['Online/offline POS & back office for multi-branch', 'stores: barcode, QRIS, Bluetooth printing.'], tags: ['Flutter', 'Next.js', 'QRIS'] });
-card({ file: 'ostalaman', title: 'Ostalaman', host: '↗ harris-cms.vercel.app',
+card({ file: 'ostalaman', title: 'Ostalaman', host: '↗ ostalaman.ostavu.web.id',
   desc: ['Company-website CMS: 24 section types, 8 business', 'templates, drag-and-drop menus & AI translation.'], tags: ['Next.js', 'Prisma', 'AI'] });
-card({ file: 'ostarestu', title: 'Ostarestu', host: '↗ harris-wedding-os.vercel.app',
+card({ file: 'ostarestu', title: 'Ostarestu', host: '↗ ostarestu.ostavu.web.id',
   desc: ['Wedding planner: budget, guests, WhatsApp invites,', 'live RSVP, seating & QR check-in + AI assistant.'], tags: ['Next.js', 'Realtime', 'AI'] });
-card({ file: 'ostawidya', title: 'Ostawidya', host: '↗ harris-learnplay.vercel.app',
+card({ file: 'ostawidya', title: 'Ostawidya', host: '↗ ostawidya.ostavu.web.id',
   desc: ['Gamified LMS: courses, XP & streaks, CBT / CPNS', 'tryouts, QR live quiz & verifiable certificates.'], tags: ['Next.js', 'Gamification', 'AI Tutor'] });
 
 // ───────────────────────── TECH STACK TILES ─────────────────────────
